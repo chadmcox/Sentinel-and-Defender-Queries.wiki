@@ -1,0 +1,2 @@
+* [Become a Microsoft Defender XDR Ninja](https://techcommunity.microsoft.com/t5/microsoft-defender-xdr-blog/become-a-microsoft-defender-xdr-ninja/ba-p/1789376)
+* [Microsoft Defender XDR Blog](https://techcommunity.microsoft.com/t5/microsoft-defender-xdr-blog/bg-p/MicrosoftThreatProtectionBlog)
