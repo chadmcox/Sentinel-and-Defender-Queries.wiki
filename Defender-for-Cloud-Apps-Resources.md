@@ -1,0 +1,1 @@
+* [Microsoft Defender for Cloud Apps Ninja Training | June 2022](https://techcommunity.microsoft.com/t5/security-compliance-and-identity/microsoft-defender-for-cloud-apps-ninja-training-june-2022/ba-p/2751518)
