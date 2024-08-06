@@ -5,4 +5,5 @@
 * [Playbooks - Phishing investigation](https://learn.microsoft.com/en-us/security/operations/incident-response-playbook-phishing)
 
 ### Should be used with 3rd party products
-* [Getting the best security value from Microsoft Defender for Office 365 when you have third party email filtering](https://learn.microsoft.com/en-us/defender-office-365/step-by-step-guides/defense-in-depth-guide
+
+* [Getting the best security value from Microsoft Defender for Office 365 when you have third party email filtering](https://learn.microsoft.com/en-us/defender-office-365/step-by-step-guides/defense-in-depth-guide)
