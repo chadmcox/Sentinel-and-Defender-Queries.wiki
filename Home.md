@@ -21,6 +21,8 @@ Delinea - Defender
 
 Proofpoint - defender
 
+[Getting the best security value from Microsoft Defender for Office 365 when you have third party email filtering](https://learn.microsoft.com/en-us/defender-office-365/step-by-step-guides/defense-in-depth-guide)
+
 Zscaler - Defender
 
 [Integrate Defender for Cloud Apps with Zscaler](https://learn.microsoft.com/en-us/defender-cloud-apps/zscaler-integration)
