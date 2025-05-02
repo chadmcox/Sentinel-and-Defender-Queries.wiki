@@ -44,3 +44,12 @@ GCP - Defender
 
 [How Defender for Cloud Apps helps protect your Google Cloud Platform (GCP) environment](https://learn.microsoft.com/en-us/defender-cloud-apps/protect-gcp)
 
+Generative AI
+
+[Discover, monitor and protect the use of Generative AI apps](https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/discover-monitor-and-protect-the-use-of-generative-ai-apps/3999228)
+
+[Defender for cloud - Enable threat protection for AI services](https://learn.microsoft.com/en-us/azure/defender-for-cloud/ai-onboarding)
+
+[Discover AI apps and data](https://learn.microsoft.com/en-us/security/security-for-ai/discover)
+
+[Protect AI with Conditional Access policy](https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-all-users-copilot-ai-security)
