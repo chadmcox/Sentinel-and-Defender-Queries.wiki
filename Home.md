@@ -10,16 +10,19 @@ OKTA - Defender
 CyberArk - Defender
 
 [Ignite news: Seamless protection for your on-prem identities with Defender for Identity](https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/ignite-news-seamless-protection-for-your-on-prem-identities-with-defender-for-id/4303398)
+
 [Integrate Defender for Identity with PAM services](https://learn.microsoft.com/en-us/defender-for-identity/integrate-microsoft-and-pam-services)
 
 Beyond Trust - Defender
 
 [Ignite news: Seamless protection for your on-prem identities with Defender for Identity](https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/ignite-news-seamless-protection-for-your-on-prem-identities-with-defender-for-id/4303398)
+
 [Integrate Defender for Identity with PAM services](https://learn.microsoft.com/en-us/defender-for-identity/integrate-microsoft-and-pam-services)
 
 Delinea - Defender
 
 [Ignite news: Seamless protection for your on-prem identities with Defender for Identity](https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/ignite-news-seamless-protection-for-your-on-prem-identities-with-defender-for-id/4303398)
+
 [Integrate Defender for Identity with PAM services](https://learn.microsoft.com/en-us/defender-for-identity/integrate-microsoft-and-pam-services)
 
 Proofpoint - defender
